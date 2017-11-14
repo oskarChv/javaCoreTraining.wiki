@@ -1,1 +1,3 @@
-Welcome to the javaCoreTraining wiki!
+Links to java Doc 
+
+https://codepen.io/oskarChv/pen/dZzpNJ
